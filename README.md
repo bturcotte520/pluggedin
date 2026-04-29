@@ -1,8 +1,8 @@
-# DISTRHO Nekobi
+# PluggedIn
 
-Simple single-oscillator synth based on the Roland TB-303.
+PluggedIn is a simple synth based on the open source project [DISTRHO Nekobi](https://github.com/DISTRHO/nekobi), a single-oscillator synth modeled after the Roland TB-303.
 
-This is a DPF'ied build of [nekobee](https://github.com/gordonjcp/nekobee), allowing LV2, VST2 and VST3 builds of the plugin,<br/>
+It is built on top of [nekobee](https://github.com/gordonjcp/nekobee) via DPF, supporting LV2, VST2, and VST3 plugin formats,<br/>
 plus a nicer UI with a simple cat animation. 🐈
 
 ## Screenshot
